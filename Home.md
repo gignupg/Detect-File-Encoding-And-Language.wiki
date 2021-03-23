@@ -1,5 +1,5 @@
 ## How it works
-This wiki gives you a short overview of how things work under the hood. It is not a detailed description but rather an approximation and simplification with no aim of being 100% accurate. 
+This wiki is supposed to you a short overview of how things work under the hood. It is not a detailed description but rather an approximation and simplification with no aim of being 100% accurate. 
 
 * [Language Detection](#language-detection)
 * [Confidence Score](#confidence-score)
