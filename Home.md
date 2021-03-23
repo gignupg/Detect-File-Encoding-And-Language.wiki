@@ -2,5 +2,5 @@
 
 ### How it works
 
-Language Detection
-Confidence Score
+* Language Detection
+* Confidence Score
