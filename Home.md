@@ -1,5 +1,5 @@
 ## How it works
-* [Language Detection](#detailed-documentation)
+* [Language Detection](#language-detection)
 * [Confidence Score](#confidence-score)
 
 ### Language Detection
