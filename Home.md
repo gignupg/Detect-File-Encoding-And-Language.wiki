@@ -1,1 +1,1 @@
-# Detect File Encoding and Language Wiki
+# Detect-File-Encoding-and-Language - Wiki
