@@ -6,6 +6,7 @@ This wiki is supposed to you a short overview of how things work under the hood.
 * [Confidence Score](#confidence-score)
 
 ### Encoding Detection
+Lorem Ipsum
 
 ### Language Detection
 To detect the language, files are read either in UTF-8 or ISO-8859-1 depending on whether UTF-8 has been detected previously. 
@@ -14,7 +15,7 @@ Files are scanned for specific words that are unique to only one language. Each 
 
 The words for each language are carefully chosen, to make sure that they appear with a similar frequency. If "the" appears on average 150 times in an English text with 30000 characters, we need to make sure that "c'est" which is a strong indication for French, appears about 150 as well in a typical French text with 30000 characters. 
 
-After counting the matches for each language we assume that the language with the most matches 
+After counting the matches for each language we assume that the language with the most matches must be the language that the file is written in. What we still need to determine is the likelihood for our assumption to be true. That's were the confidence score comes into play. 
 
 ### Confidence Score
 Lorem Ipsum
