@@ -1,6 +1,6 @@
 ## How it works
-* Language Detection
-* Confidence Score
+* [Language Detection](#detailed-documentation)
+* [Confidence Score](#confidence-score)
 
 ### Language Detection
 Some Text
