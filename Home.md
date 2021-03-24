@@ -6,7 +6,10 @@ This wiki is supposed to you a short overview of how things work under the hood.
 * [Confidence Score](#confidence-score)
 
 ### Encoding Detection
-Lorem Ipsum
+##### Checking for UTF-8:
+First, we open the input file with UTF-8. If any weirdly formatted question marks (�) are found we assume that the encoding is not UTF-8. If no such questions marks (�) are encountered 
+
+##### Assigning non-UTF-8 Encodings:
 
 ### Language Detection
 To detect the language, files are read either in UTF-8 or ISO-8859-1 depending on whether UTF-8 has been detected previously. 
