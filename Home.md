@@ -1,10 +1,10 @@
 ## How it works
 This wiki is supposed to you a short overview of how things work under the hood. It is not a detailed description but rather an approximation and simplification with no aim of being 100% accurate. 
 
-* [Encoding Detection](#encoding-detection)
- -[Checking for UTF-8](#checking-for-utf-8)
-* [Language Detection](#language-detection)
-* [Confidence Score](#confidence-score)
+- [Encoding Detection](#encoding-detection)
+ * [Checking for UTF-8](#checking-for-utf-8)
+- [Language Detection](#language-detection)
+- [Confidence Score](#confidence-score)
 
 ### Encoding Detection
 #### Checking for UTF-8:
