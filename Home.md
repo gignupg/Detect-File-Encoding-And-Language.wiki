@@ -2,6 +2,7 @@
 This wiki is supposed to you a short overview of how things work under the hood. It is not a detailed description but rather an approximation and simplification with no aim of being 100% accurate. 
 
 * [Encoding Detection](#encoding-detection)
+** [Checking for UTF-8](#checking-for-utf-8)
 * [Language Detection](#language-detection)
 * [Confidence Score](#confidence-score)
 
@@ -25,12 +26,12 @@ After counting the matches for each language we assume that the language with th
 ### Confidence Score
 Determining the final confidence score involves two steps:
 
-##### Language Ratio
+#### Language Ratio
 To calculate the language ratio we compare the two languages that have the most matches. If we find 150 English matches, 12 Chinese matches, and 2 Japanese matches, we only compare English and Chinese. Of those two languages, English takes up about 93% and Chinese 7%. Hence the language ratio will be 0.93.
 
 The language ratio however is not our final score. It is merely a starting point. To prevent inaccuracy we need to take into account the [frequency](#frequency-adjustments) of our matches.
 
-##### Frequency Adjustments
+#### Frequency Adjustments
 Let’s look at an example to get a better understanding of why frequency is so important. Suppose our text file contains 30000 characters and we’re unable to find any matches except for one English match. According to our [language ratio](#language-ratio), we can be 100% certain that the text must be English. However, if we consider the frequency, we notice that 1 match in a text of 30000 characters is very little. Typically we would expect around 150 matches in a text of that size. So, we have no choice but to decrease our final confidence score significantly.
 
 But why were there so few matches in the first place? Well, there are several possible explanations. For one, somebody might have messed with the encoding so that the text became indecipherable. Incidentally, the letter combination “the” appeared once in the whole text. Another explanation for a very low frequency might be that the original text file is written in a language or encoding that is not yet supported by our library. That’s why frequency is so important when determining the confidence score. 
