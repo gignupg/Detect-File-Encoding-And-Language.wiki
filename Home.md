@@ -27,7 +27,6 @@ The words for each language are carefully chosen, to make sure that they appear 
 After counting the matches for each language we assume that the language with the most matches must be the language that the file is written in. What we still need to determine is the likelihood for our assumption to be true. That's where the [confidence score](#confidence-score) comes in. 
 
 ### Confidence Score
-Determining the final confidence score involves two steps:
 
 #### Language Ratio
 To calculate the language ratio we compare the two languages that have the most matches. If we find 150 English matches, 12 Chinese matches, and 2 Japanese matches, we only compare English and Chinese. Of those two languages, English takes up about 93% and Chinese 7%. Hence the language ratio will be 0.93.
