@@ -6,6 +6,7 @@ This wiki is supposed to give you a short overview of how things work under the 
   * [Determining other Encodings](#determining-other-encodings)
 - [Language Detection](#language-detection)
 - [Confidence Score](#confidence-score)
+  * [Unicode](#unicode)
   * [Language Ratio](#language-ratio)
   * [Frequency Adjustments](#frequency-adjustments)
 
