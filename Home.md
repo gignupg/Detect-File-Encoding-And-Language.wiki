@@ -2,8 +2,8 @@
 This wiki is supposed to give you a short overview of how things work under the hood. It is not a detailed description but rather an approximation and simplification with no aim of being 100% accurate. 
 
 - [Encoding Detection](#encoding-detection)
-  * [Checking for UTF-8](#checking-for-utf-8)
-  * [Determining non-UTF-8 Encodings](#determining-non-utf-8-encodings)
+  * [Checking for Unicode](#checking-for-unicode)
+  * [Determining other Encodings](#determining-other-encodings)
 - [Language Detection](#language-detection)
 - [Confidence Score](#confidence-score)
   * [Language Ratio](#language-ratio)
