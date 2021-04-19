@@ -44,5 +44,5 @@ Let’s look at an example to get a better understanding of why frequency is so 
 
 But why were there so few matches in the first place? Well, there are several possible explanations. For one, somebody might have messed with the encoding so that the text became indecipherable. Incidentally, the letter combination “the” appeared once in the whole text which is why the language ratio detects English. Another explanation for a very low frequency might be that the original text file is written in a language or encoding that is not yet supported by the library. That’s why frequency is so important when determining the confidence score. 
 
-> Note: If the encoding is not Unicode, both the confidence score for the encoding and for the language will be the same.
+> Note: If the encoding is not Unicode, the confidence score for the encoding as well as the confidence score for the language will be the same.
 
