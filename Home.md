@@ -1,5 +1,5 @@
 ## How it works
-This wiki is supposed to you a short overview of how things work under the hood. It is not a detailed description but rather an approximation and simplification with no aim of being 100% accurate. 
+This wiki is supposed to give you a short overview of how things work under the hood. It is not a detailed description but rather an approximation and simplification with no aim of being 100% accurate. 
 
 - [Encoding Detection](#encoding-detection)
   * [Checking for UTF-8](#checking-for-utf-8)
@@ -10,12 +10,15 @@ This wiki is supposed to you a short overview of how things work under the hood.
   * [Frequency Adjustments](#frequency-adjustments)
 
 ### Encoding Detection
-#### Checking for UTF-8:
-When opening a text file with UTF-8 all characters that are not recognized by UTF-8 are transformed into a slightly weird-looking question mark (�). That's what we take advantage of. If we read a file with UTF-8 and find any of those question marks we know for sure that it is not UTF-8. On the other hand, if we don't find any strange-looking question marks, we know that the file must be encoded with UTF-8 and we have found the encoding. 
+#### Checking for Unicode:
+##### Byte Order Mark
+The first thing we try is using the [byte order mark](https://en.wikipedia.org/wiki/Byte_order_mark#Byte_order_marks_by_encoding) to detect the encoding.
 
-#### Determining non-UTF-8 Encodings:
-If we find out that the encoding is not UTF-8 we try to [determine the language](#language-detection) first and with that information assign the appropriate encoding. Because once we know the language and that it is not UTF-8 we can simply look at an encoding table and read off the encoding.
+##### UTF-8
+When opening a text file with UTF-8 all characters that are not recognized by UTF-8 are transformed into a slightly weird-looking question mark (�). That's what we take advantage of. If we read a file with UTF-8 and find any of those question marks we know for sure that it is not UTF-8. On the other hand, if we don't find any strange-looking question marks, we know that the file must be encoded with UTF-8 and we have found the encoding.
 
+#### Determining other Encodings:
+If we find out that the encoding is none of the above, we try to first [determine the language](#language-detection). With that information, we assign the appropriate encoding. Because once we know the language we can simply look at an encoding table and read off the encoding.
 
 ### Language Detection
 To detect the language, files are read either in UTF-8 or ISO-8859-1 depending on whether UTF-8 has been detected previously. 
