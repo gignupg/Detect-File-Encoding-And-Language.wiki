@@ -12,10 +12,10 @@ This wiki is supposed to give you a short overview of how things work under the 
 ### Encoding Detection
 #### Checking for Unicode:
 ##### Byte Order Mark
-The first thing we try is using the [byte order mark](https://en.wikipedia.org/wiki/Byte_order_mark#Byte_order_marks_by_encoding) to detect the encoding.
+The first thing we try is using the [byte order mark](https://en.wikipedia.org/wiki/Byte_order_mark#Byte_order_marks_by_encoding) to detect the encoding. If this approach yields no result, we continue with the next technique:
 
 ##### UTF-8
-When opening a text file with UTF-8 all characters that are not recognized by UTF-8 are transformed into a slightly weird-looking question mark (�). That's what we take advantage of. If we read a file with UTF-8 and find any of those question marks we know for sure that it is not UTF-8. On the other hand, if we don't find any strange-looking question marks, we know that the file must be encoded with UTF-8 and we have found the encoding.
+When opening a text file with UTF-8 all characters that are not recognized by UTF-8 are transformed into a slightly weird-looking question mark (�). You can read more about it on [nodejs.org](https://nodejs.org/api/buffer.html#buffer_buffers_and_character_encodings). That's what we take advantage of. If we read a file with UTF-8 and find any of those question marks we know for sure that it is not UTF-8. On the other hand, if we don't find any strange-looking question marks, we know that the file must be encoded with UTF-8 and we have found the encoding.
 
 #### Determining other Encodings:
 If we find out that the encoding is none of the above, we try to first [determine the language](#language-detection). With that information, we assign the appropriate encoding. Because once we know the language we can simply look at an encoding table and read off the encoding.
