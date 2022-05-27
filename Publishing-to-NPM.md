@@ -6,3 +6,5 @@
 - `npm i -g browserify uglify-js`
 - `npm run build`
 - `npm run minify`
+- `npm run test`
+- `npm publish`
