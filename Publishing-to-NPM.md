@@ -1,6 +1,7 @@
 ## Step-By-Step Instructions
 - Download [Subtitle Database](https://drive.google.com/drive/folders/1YjidLIUYm77iizcMD3xE67KAK_7wHC1t?usp=sharing) into `~/Documents`
 - Upgrade `version` in `package.json`
+- Test in the [browser](https://detect-file-encoding-and-language-browser-test.netlify.app/)
 - `npm i`
 - `mkdir umd`
 - `npm i -g browserify uglify-js`
