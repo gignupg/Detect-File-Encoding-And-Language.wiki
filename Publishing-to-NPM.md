@@ -8,5 +8,5 @@
 - `npm run minify`
 - `npm run test`
 - `git push`
-- Test in the [browser](https://detect-file-encoding-and-language-browser-test.netlify.app/)
+- Test in the [browser](https://github.com/gignupg/Detect-File-Encoding-And-Language-Browser-Test)
 - `npm publish`
