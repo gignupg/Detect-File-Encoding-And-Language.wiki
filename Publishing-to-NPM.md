@@ -3,7 +3,7 @@
 - Upgrade `version` in `package.json`
 - `npm i`
 - `mkdir umd`
-- `npm i -g browserify uglify-js`
+- `sudo npm i -g browserify uglify-js`
 - `npm run build`
 - `npm run minify`
 - `npm run test`
