@@ -7,6 +7,6 @@
 - `npm run build`
 - `npm run minify`
 - `npm run testFolder`
-- `git push`
-- Test in the [browser](https://github.com/gignupg/Detect-File-Encoding-And-Language/tree/main/tests/browser-test)
+- Push changes to GitHub
+- Test in the [browser](https://github.com/gignupg/Detect-File-Encoding-And-Language/tree/main/tests/browser/browser-test)
 - `npm publish`
