@@ -6,7 +6,7 @@
 - `sudo npm i -g browserify uglify-js`
 - `npm run build`
 - `npm run minify`
-- `npm run testFolder`
+- `npm run test`
 - Push changes to GitHub
 - Test in the [browser](https://github.com/gignupg/Detect-File-Encoding-And-Language/tree/main/tests/browser/browser-test)
 - `npm publish`
