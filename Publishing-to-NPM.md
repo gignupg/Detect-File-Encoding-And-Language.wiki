@@ -4,7 +4,7 @@ Instructions for myself as I'm the only one who can publish changes to NPM:
 - Upgrade `version` in `package.json`
 - `npm i`
 - `mkdir umd`
-- `sudo npm i -g browserify uglify-js`
+- `npm i -g browserify uglify-js`
 - `npm run build`
 - `npm run minify`
 - `npm run test`
