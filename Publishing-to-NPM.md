@@ -1,4 +1,5 @@
 ## Step-By-Step Instructions
+Instructions for myself as I'm the only one who can publish changes to NPM:
 - Download [Subtitle Database](https://drive.google.com/drive/u/0/folders/1bVusniIIN6GpuOCi7CwZBOerckkD3hXR) into `~/Documents`
 - Upgrade `version` in `package.json`
 - `npm i`
