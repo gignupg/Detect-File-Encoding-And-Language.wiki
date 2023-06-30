@@ -1,5 +1,5 @@
 ## Step-By-Step Instructions
-- Download [Subtitle Database](https://drive.google.com/drive/folders/1YjidLIUYm77iizcMD3xE67KAK_7wHC1t?usp=sharing) into `~/Documents`
+- Download [Subtitle Database](https://drive.google.com/drive/u/0/folders/1bVusniIIN6GpuOCi7CwZBOerckkD3hXR) into `~/Documents`
 - Upgrade `version` in `package.json`
 - `npm i`
 - `mkdir umd`
